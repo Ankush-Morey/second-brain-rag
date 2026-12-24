@@ -1,0 +1,8 @@
+Project Apollo Launch Plan
+Project Apollo is scheduled to launch on October 15, 2026. The primary goal of the release is to introduce an offline-first note-taking experience with instant local search. Sarah Jenkins is the lead product manager, and David Chen is leading the backend engineering team.
+Pricing and Subscription Tiers
+The Basic tier will remain completely free for individual users and includes up to 500 notes and 1 GB of cloud storage. The Pro tier costs $12 per month (or $110 billed annually) and unlocks unlimited notes, AI-powered summaries, and priority email support. Team workspaces start at $25 per user per month.
+Technical Architecture
+The desktop app is built using Electron and React, while the local search index relies on SQLite with full-text search enabled. Syncing between devices uses end-to-end encryption via WebSockets, ensuring that user notes cannot be read on the company servers.
+Customer Support and Refunds
+Live chat support is available Monday through Friday from 9:00 AM to 6:00 PM EST. Users who upgrade to the Pro tier are eligible for a full refund within 14 days of their initial purchase if they are not satisfied with the service.
